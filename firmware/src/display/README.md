@@ -32,8 +32,8 @@ LVGL firmware for the Cheap Yellow Display (ESP32-2432S028). Acts as the primary
 
 ## Build/flash
 - Option A (prebuilt, v0.2.0): flash the release binaries in `releases/v0.2.0/` (`cyd-bootloader-0.2.0.bin`, `cyd-partitions-0.2.0.bin`, `cyd-firmware-0.2.0.bin`) with esptool/PlatformIO upload.
-- Option B (build): from `firmware/src/display/CYD` run `pio run -e cyd` (or `pio run -t upload -e cyd --upload-port <port>` to flash).
-- Binaries output to `.pio/build/cyd/` (bootloader, partitions, firmware) if you build locally.
+- Option B (build): from `firmware/src/display/CYD` run `pio run -e cyd_s3` (or `pio run -t upload -e cyd_s3 --upload-port <port>` to flash).
+- Binaries output to `.pio/build/cyd_s3/` (bootloader, partitions, firmware) if you build locally.
 - Why three files? esptool needs bootloader + partitions + firmware; PlatformIO upload handles packing automatically if you just use `pio run -t upload`.
 - If needed, hold BOOT and tap RST to enter bootloader before upload.
 - Version shown on UI labels: **v0.2.0**.
