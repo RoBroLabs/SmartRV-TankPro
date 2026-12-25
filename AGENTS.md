@@ -7,12 +7,12 @@ Open hardware and firmware for monitoring and controlling RV and boat water tank
 ## Layout
 
 - `firmware/src/controller/` (ESPHome), `firmware/src/display/CYD/` (PlatformIO, LVGL), `firmware/src/display/calibration/`
-- `hardware/` (design and fabrication files; `legacy/` is history), `releases/` (prebuilt binaries), `docs/`
+- `hardware/` (READMEs and images for the current v3 design; its design and fabrication files are not in the repository; `legacy/` holds the old v1 and v2 files), `releases/` (prebuilt binaries), `docs/`
 
 ## Commands
 
 - Controller, in `firmware/src/controller/esphome/`: `esphome compile tankpro.yaml`
-- Display, in `firmware/src/display/CYD/`: `pio run -e cyd_s3` (some READMEs still say `-e cyd`)
+- Display, in `firmware/src/display/CYD/`: `pio run -e cyd_s3`
 - Touch calibration, in `firmware/src/display/calibration/`: `pio run -e cyd_touch_calib`
 - There are no automated tests, lint command or CI.
 
@@ -26,4 +26,4 @@ Open hardware and firmware for monitoring and controlling RV and boat water tank
 - The controller drives a valve. Keep the failsafe shut-off and fault handling, and say plainly whether a change was tested on real hardware.
 - Never commit `secrets.yaml`, Wi-Fi details or keys.
 - Never commit `.pio/` or `.esphome/` build folders.
-- Licences differ: hardware is CERN OHL-W v2 (`LICENSE-HARDWARE`), software and firmware are MIT (`LICENSE`).
+- Licences differ: current hardware is CERN OHL-W v2 (`LICENSE-HARDWARE`), software and firmware are MIT (`LICENSE`), and `hardware/legacy/v1-v2/` is GPLv3 (its own `LICENSE`).
